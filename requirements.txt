@@ -1,0 +1,16 @@
+pandas
+numpy
+geopandas
+xarray
+rioxarray
+rasterio
+matplotlib
+seaborn
+requests
+jupyter
+duckdb
+folium
+leafmap
+pystac-client
+planetary-computer
+odc-stac
